@@ -14,7 +14,7 @@ A real-time system monitoring tool built with Node.js that displays CPU usage pe
 
 ```bash
 # Clone the repository
-git clone https://github.com/yourusername/machine-js.git
+git clone https://github.com/Buildwithtier/machine-js.git
 
 # Navigate to project directory
 cd machine-js
